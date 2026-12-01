@@ -1,0 +1,9 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #FFF5F5;
+    font-family: "American Typewriter", cursive;
+}
