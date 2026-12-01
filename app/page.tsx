@@ -55,7 +55,12 @@ export async function DisplayInfo() {
 
   return (
       <StyledInfo>
-        <img src={session.user.image} alt="Image of user's GitHub profile picture." />
+
+          {session.user.image ? (
+              <img src={session.user.image} alt="Image of user's GitHub profile picture." />
+          ) : null
+          }
+
           <br/>
         <h3>{session.user.name}</h3>
         <h3>{session.user.email}</h3>
